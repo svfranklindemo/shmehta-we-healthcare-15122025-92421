@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/language-masters/fr/:/fr/",
-    "/content/wknd-universal/language-masters/fr:/fr",
-    "/content/wknd-universal/language-masters/es/:/es/",
-    "/content/wknd-universal/language-masters/es:/es",
-    "/content/wknd-universal/language-masters/ja/:/ja/",
-    "/content/wknd-universal/language-masters/ja:/ja",
-    "/content/wknd-universal/language-masters/de/:/de/",
-    "/content/wknd-universal/language-masters/de:/de",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json"
+    "/content/shmehta-wehealth-15122506/language-masters/en:/",
+    "/content/shmehta-wehealth-15122506/language-masters/en/:/en/",
+    "/content/shmehta-wehealth-15122506/language-masters/fr/:/fr/",
+    "/content/shmehta-wehealth-15122506/language-masters/fr:/fr",
+    "/content/shmehta-wehealth-15122506/language-masters/es/:/es/",
+    "/content/shmehta-wehealth-15122506/language-masters/es:/es",
+    "/content/shmehta-wehealth-15122506/language-masters/ja/:/ja/",
+    "/content/shmehta-wehealth-15122506/language-masters/ja:/ja",
+    "/content/shmehta-wehealth-15122506/language-masters/de/:/de/",
+    "/content/shmehta-wehealth-15122506/language-masters/de:/de",
+    "/content/shmehta-wehealth-15122506/configuration:/.helix/config.json",
+    "/content/shmehta-wehealth-15122506/metadata:/metadata.json",
+    "/content/shmehta-wehealth-15122506/redirects:/redirects.json",
+    "/content/shmehta-wehealth-15122506/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/shmehta-wehealth-15122506/",
+    "/content/dam/shmehta-wehealth-15122506/"
   ]
 }
